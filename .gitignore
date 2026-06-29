@@ -8,3 +8,15 @@ dist/
 build/
 .venv/
 venv/
+
+# Research and Scrapers
+X_Scrapers_research/
+twscrape/
+temp_test/
+temp_repos/
+
+# Local databases and logs
+*.db
+*.log
+*.tw_session
+data/
